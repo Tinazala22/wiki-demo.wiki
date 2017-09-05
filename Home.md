@@ -1,1 +1,5 @@
-Welcome to the wiki-demo wiki!
+Project Base
+==============
+
+## Get Started
+To get started with **Base**, head over to the [[Getting Started Guide|Get-Started]].
