@@ -8,7 +8,7 @@
 
 |  | |
 | ------------- | ------------- |
-| Date          | 16th August, 2017  |
+| Date          | 17th August, 2017  |
 | Duration      | 1 hour           |
 | Venue         | CEP 209 |
 | Agenda        | Basics of Git  |
