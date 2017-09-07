@@ -15,7 +15,6 @@
 | Discussion & Activities  | Various project ideas of a team Communication app was finalized.  |
 | Members Present  | Devanshi, Dimple, Drashti, Kunal, Meenakshi, Ronak, Sharvil, Sneha |
 | Members Absent  | Ashim, Devam  |
-| Content Cell  | Content Cell  |
 
 
 
